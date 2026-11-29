@@ -6,6 +6,8 @@ Estimates an electric vehicle's energy consumption (**Wh/km**) for a trip from t
 
 <img width="1207" height="698" alt="image" src="https://github.com/user-attachments/assets/047d67df-cb60-4a63-85dd-69de87507421" />
 Dataset: *BEV energy dynamics dataset* by M. Yasko, A. Moussa, F. Tian, H. Kazmi, J. Driesen and W. Martinez (KU Leuven / EnergyVille).
+
+
 ## How it works
 
 Enter the outside temperature, average speed, share of time nearly stopped, trip distance and vehicle. Click **Predict** to get consumption in Wh/km, trip energy in kWh and the share of your battery used. A chart shows how consumption changes as you move each input.
