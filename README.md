@@ -1,6 +1,8 @@
 # 🔋 EV Companion
 
-**Live app:** https://your-app-name.streamlit.app
+**Live app:** https://ev-companion-i8ljnhmygk7w3277hjv9d4.streamlit.app/
+
+
 By Rohan Thakur
 
 Estimates an electric vehicle's energy consumption (**Wh/km**) for a trip from the weather, speed and driving pattern, and shows the battery use. Built on real driving data.
