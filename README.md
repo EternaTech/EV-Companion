@@ -4,7 +4,7 @@ By Rohan Thakur
 
 Estimates an electric vehicle's energy consumption (**Wh/km**) for a trip from the weather, speed and driving pattern, and shows the battery use. Built on real driving data.
 
-![App screenshot](screenshots/app.png)
+<img width="1348" height="740" alt="image" src="https://github.com/user-attachments/assets/9a4b3a25-3372-403c-ad2b-0697db9df7ee" />
 
 ## How it works
 
