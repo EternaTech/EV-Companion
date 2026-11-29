@@ -1,0 +1,6 @@
+data/
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+trips_summary.csv
+trips_clean.csv
